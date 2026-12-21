@@ -1,14 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Gentleforms" width="100%">
+  <img src="assets/header-light.svg" alt="Gentleforms: Forms only you can read." width="100%">
 </picture>
-
-<h3 align="center">Forms only you can read.</h3>
-
-<p align="center">
-  <a href="https://bsky.app/profile/gentleforms.com">Bluesky</a> ·
-  <a href="mailto:hello@gentleforms.com">hello@gentleforms.com</a>
-</p>
 
 ## What is Gentleforms
 
@@ -53,6 +46,11 @@ We'd rather be precise than impressive.
 ## Security
 
 Found a vulnerability? Please email [security@gentleforms.com](mailto:security@gentleforms.com) instead of opening a public issue.
+
+## Contact
+
+- **Bluesky:** [@gentleforms.com](https://bsky.app/profile/gentleforms.com), where we build in public
+- **Email:** [hello@gentleforms.com](mailto:hello@gentleforms.com)
 
 ## License
 
