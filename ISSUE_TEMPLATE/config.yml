@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/gentleforms/.github/blob/main/SECURITY.md
+    about: Please don't open a public issue. Email security@gentleforms.com instead.
+  - name: Questions and feedback
+    url: https://bsky.app/profile/gentleforms.com
+    about: Talk to us on Bluesky, or email hello@gentleforms.com.

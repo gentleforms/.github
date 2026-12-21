@@ -43,9 +43,11 @@ We'd rather be precise than impressive.
 | Billing details | No | Handled by our payment provider. |
 | Response count and timestamps | No | Needed for limits, notifications and your dashboard. |
 
-## Security
+## Security and contributing
 
 Found a vulnerability? Please email [security@gentleforms.com](mailto:security@gentleforms.com) instead of opening a public issue.
+
+Read our [security policy](https://github.com/gentleforms/.github/blob/main/SECURITY.md) for what to include and how we handle reports. Want to contribute? See [CONTRIBUTING.md](https://github.com/gentleforms/.github/blob/main/CONTRIBUTING.md) and our [Code of Conduct](https://github.com/gentleforms/.github/blob/main/CODE_OF_CONDUCT.md).
 
 ## Contact
 
