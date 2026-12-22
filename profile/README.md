@@ -5,14 +5,14 @@
 
 ## What is Gentleforms
 
-Gentleforms is an end-to-end encrypted form builder. You build a form, share a link, and read the answers. Every answer is encrypted in the respondent's browser, and only the form owner holds the key. Proudly developed in Germany, hosted in Europe.
+Gentleforms is an end-to-end encrypted form builder. You build a form, share a link, and read the answers. Every answer is encrypted in the respondent's browser, and only the team that owns the form holds the key. Proudly developed in Germany, hosted in Europe.
 
 > [!NOTE]
 > Gentleforms is in early development and not available yet. Everything below describes how we intend it to work, not a finished product. Follow along on [Bluesky](https://bsky.app/profile/gentleforms.com).
 
 ## Why
 
-Most form tools can read every answer you collect: job applications, health questions, anonymous feedback that isn't really anonymous. You can't check what happens to those answers, and a single breach makes them public.
+Most form tools can read every answer you collect: client intake, health questions, anonymous feedback that isn't really anonymous. You can't check what happens to those answers, and a single breach makes them public.
 
 We genuinely believe privacy should be the default, not a premium feature. So we are building Gentleforms in a way that we can't read your answers, and in the open, so you can check that claim instead of taking our word for it.
 
@@ -20,12 +20,12 @@ We genuinely believe privacy should be the default, not a premium feature. So we
 
 1. **You create a form.** Questions, logic and design are stored like in any other form tool.
 2. **Your device holds the key.** When you sign in with a passkey, a key will be derived on your device. It is never meant to reach our servers.
-3. **Respondents answer.** Each answer will be encrypted in their browser with your form's public key before it is sent.
+3. **Respondents answer.** Each answer will be encrypted in their browser with your team's public key before it is sent.
 4. **Only you can open it.** Our servers will only ever store ciphertext. Decryption happens on your device, and nowhere else.
 
 ## Target architecture
 
-- **Encryption in the browser.** Each form gets its own key pair. The public key ships with the form, the private key stays encrypted under your account key, which only exists on your devices.
+- **Encryption in the browser.** Each team gets its own key pair. The public key ships with the team's forms. Every member gets their own encrypted copy of the private key, which only their account key can open.
 - **Passkeys only.** No passwords. The account key is derived from your passkey, so signing in and unlocking your answers are the same step.
 - **Recovery without a back door.** If you lose every device, you recover with a code sent to your email plus a 12-word recovery phrase. Without the phrase, nobody can decrypt your answers, including us.
 - **AI agents without access to answers.** Assistants can build and edit forms through MCP. They work with questions and settings only, never with answers.
@@ -56,6 +56,6 @@ Read our [security policy](https://github.com/gentleforms/.github/blob/main/SECU
 
 ## License
 
-Our code is public, and it stays that way. Each repository has its own license, so check the `LICENSE` file in the repository you are looking at.
+There is no product code yet. Once there is, it will be public. Each repository has its own license, so check the `LICENSE` file in the repository you are looking at.
 
 The Gentleforms name, logo and brand assets are not covered by those licenses.
