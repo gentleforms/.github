@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Gentleforms: Forms only you can read." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gentleforms/.github/main/profile/assets/header-dark.png">
+  <img src="https://raw.githubusercontent.com/gentleforms/.github/main/profile/assets/header-light.png" alt="Gentleforms: Forms only you can read." width="100%">
 </picture>
 
 ## What is Gentleforms
