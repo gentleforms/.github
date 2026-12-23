@@ -43,6 +43,18 @@ We'd rather be precise than impressive.
 | Billing details | No | Handled by our payment provider. |
 | Response count and timestamps | No | Needed for limits, notifications and your dashboard. |
 
+## Our domains
+
+These three domains belong to us. None of them serves a website yet.
+
+| Domain | What it will be used for |
+|---|---|
+| `gentleforms.com` | Our main domain: website, app and email |
+| `gentleforms.eu` | Forms only. Every form you get a link to will live here |
+| `gentleforms.de` | Redirects to `gentleforms.com` |
+
+You will only ever sign in on `gentleforms.com`, never on a form. A similar name under any other domain isn't ours. If you come across one that pretends to be us, please tell us at [security@gentleforms.com](mailto:security@gentleforms.com).
+
 ## Security and contributing
 
 Found a vulnerability? Please email [security@gentleforms.com](mailto:security@gentleforms.com) instead of opening a public issue.
