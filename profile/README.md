@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" alt="Gentleforms: Forms only you can read." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gentleforms/.github/main/profile/assets/header-dark.png">
+  <img src="https://raw.githubusercontent.com/gentleforms/.github/main/profile/assets/header-light.png" alt="Gentleforms: Forms only you can read." width="100%">
 </picture>
 
 ## What is Gentleforms
@@ -53,7 +53,10 @@ These three domains belong to us. None of them serves a website yet.
 | `gentleforms.eu` | Forms only. Every form you get a link to will live here |
 | `gentleforms.de` | Redirects to `gentleforms.com` |
 
-You will only ever sign in on `gentleforms.com`, never on a form. A similar name under any other domain isn't ours. If you come across one that pretends to be us, please tell us at [security@gentleforms.com](mailto:security@gentleforms.com).
+> [!WARNING]
+> Any other domain isn't ours, even if it looks like it or says it belongs to us. Watch out for typos, such as a missing "s" or a different ending. If we ever add a domain, it will be listed here first. We don't plan to add any beyond these three.
+
+You will only ever sign in on `gentleforms.com`, never on a form. If you come across a site that pretends to be us, please tell us at [security@gentleforms.com](mailto:security@gentleforms.com).
 
 ## Security and contributing
 
