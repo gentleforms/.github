@@ -19,7 +19,7 @@ We will confirm that we received your report within a few working days, keep you
 
 - Any way to read answers without the form owner's key
 - Key material or plaintext answers reaching our servers, logs or third parties
-- Ways around passkey sign-in or account recovery
+- Ways around sign-in or account recovery
 - AI agents or API clients getting access to answers
 
 ## Good faith

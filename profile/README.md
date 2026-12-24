@@ -19,15 +19,16 @@ We genuinely believe privacy should be the default, not a premium feature. So we
 ## How it is supposed to work
 
 1. **You create a form.** Questions, logic and design are stored like in any other form tool.
-2. **Your device holds the key.** When you sign in with a passkey, a key will be derived on your device. It is never meant to reach our servers.
+2. **Your device holds the key.** When you sign in, your browser will derive a key from your password. Neither the password nor this key is ever meant to reach our servers.
 3. **Respondents answer.** Each answer will be encrypted in their browser with your team's public key before it is sent.
 4. **Only you can open it.** Our servers will only ever store ciphertext. Decryption happens on your device, and nowhere else.
 
 ## Target architecture
 
 - **Encryption in the browser.** Each team gets its own key pair. The public key ships with the team's forms. Every member gets their own encrypted copy of the private key, which only their account key can open.
-- **Passkeys only.** No passwords. The account key is derived from your passkey, so signing in and unlocking your answers are the same step.
-- **Recovery without a back door.** If you lose every device, you recover with a code sent to your email plus a 12-word recovery phrase. Without the phrase, nobody can decrypt your answers, including us.
+- **A password that stays in your browser.** You choose your own, with at least 15 characters. Your browser derives two things from it: a proof that lets you sign in, and the account key that unlocks your answers. We only ever get the proof.
+- **A code at every sign-in.** It comes by email or from an authenticator app.
+- **Recovery without a back door.** If you forget your password, you get back in with a code sent to your email plus the 12 words on your emergency sheet, which you save when you sign up. We don't have these words, so we can't open your answers for you if they are lost too.
 - **AI agents without access to answers.** Assistants can build and edit forms through MCP. They work with questions and settings only, never with answers.
 - **Hosted in the EU.** Application, database and storage run in European data centres.
 
